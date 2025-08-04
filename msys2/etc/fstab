@@ -1,0 +1,5 @@
+# For a description of the file format, see the Users Guide  
+# http://cygwin.com/cygwin-ug-net/using.html#mount-table  
+none / cygdrive binary,posix=0,noacl,user 0 0 
+C:\Users\Axel\Downloads\ProxSpace-3.11-V2\ProxSpace-3.11\setup /setup ntfs noacl 0 0 
+C:\Users\Axel\Downloads\ProxSpace-3.11-V2\ProxSpace-3.11\pm3 /pm3 ntfs noacl 0 0 
